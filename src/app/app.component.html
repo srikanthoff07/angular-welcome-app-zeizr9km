@@ -1,0 +1,51 @@
+<div class="page">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-icon">NW</div>
+      <div>
+        <p class="brand-title">Nimbus Weather</p>
+        <p class="brand-subtitle">Live local forecast</p>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <p>Bengaluru, India</p>
+      <p>Friday, January 30, 2026</p>
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="site-nav">
+    <a
+      routerLink="/"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+      >Home</a
+    >
+    <a routerLink="/over-view" routerLinkActive="active">Overview</a>
+  </nav>
+
+  <!-- CONTENT AREA -->
+  <main class="content-layout">
+    <aside class="sidebar left">
+      <app-cities></app-cities>
+    </aside>
+
+    <section class="main-content">
+      <router-outlet></router-outlet>
+    </section>
+
+    <aside class="sidebar right">
+      <app-alert></app-alert>
+    </aside>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div>
+      <p class="footer-title">Nimbus Weather</p>
+      <p class="footer-sub">Forecast data for demo layout only.</p>
+    </div>
+  </footer>
+</div>

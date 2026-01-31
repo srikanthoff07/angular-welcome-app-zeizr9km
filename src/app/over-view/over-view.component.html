@@ -1,0 +1,218 @@
+<div class="layout">
+  <aside class="side-panel">
+    <section class="panel-card" id="overview">
+      <h3>Today</h3>
+      <div class="temp-block">
+        <div>
+          <p class="temp">28&deg;C</p>
+          <p class="temp-desc">Partly cloudy</p>
+        </div>
+        <div class="temp-range">
+          <p>H: 31&deg;C</p>
+          <p>L: 22&deg;C</p>
+        </div>
+      </div>
+      <div class="chip-row">
+        <span>UV: 6</span>
+        <span>Humidity: 52%</span>
+        <span>Wind: 12 km/h</span>
+      </div>
+    </section>
+
+    <section class="panel-card" id="alerts">
+      <h3>Alerts</h3>
+      <ul class="alert-list">
+        <li>Air quality moderate until 6 PM.</li>
+        <li>Light showers possible tonight.</li>
+        <li>No severe weather advisories.</li>
+      </ul>
+    </section>
+  </aside>
+
+  <main class="main-panel" aria-label="Main weather content">
+    <div class="main-scroll">
+      <section class="hero-card">
+        <div>
+          <p class="hero-label">Now</p>
+          <h1>28&deg;C with drifting clouds</h1>
+          <p class="hero-sub">Feels like 30&deg;C - Chance of rain 20%</p>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <p class="metric-label">Pressure</p>
+            <p class="metric">1012 hPa</p>
+          </div>
+          <div>
+            <p class="metric-label">Visibility</p>
+            <p class="metric">9.6 km</p>
+          </div>
+          <div>
+            <p class="metric-label">Dew Point</p>
+            <p class="metric">18&deg;C</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="forecast">
+        <div class="section-header">
+          <h2>7-Day Outlook</h2>
+          <button class="ghost">View weekly</button>
+        </div>
+        <div class="forecast-grid">
+          <article class="forecast-card">
+            <p class="day">Sat</p>
+            <p class="icon">Clouds</p>
+            <p class="range">30&deg;C / 23&deg;C</p>
+            <p class="desc">Warm clouds</p>
+          </article>
+          <article class="forecast-card">
+            <p class="day">Sun</p>
+            <p class="icon">Sunny</p>
+            <p class="range">31&deg;C / 24&deg;C</p>
+            <p class="desc">Bright spells</p>
+          </article>
+          <article class="forecast-card">
+            <p class="day">Mon</p>
+            <p class="icon">Drizzle</p>
+            <p class="range">29&deg;C / 22&deg;C</p>
+            <p class="desc">Light rain</p>
+          </article>
+          <article class="forecast-card">
+            <p class="day">Tue</p>
+            <p class="icon">Showers</p>
+            <p class="range">27&deg;C / 21&deg;C</p>
+            <p class="desc">Showers</p>
+          </article>
+          <article class="forecast-card">
+            <p class="day">Wed</p>
+            <p class="icon">Clear</p>
+            <p class="range">28&deg;C / 20&deg;C</p>
+            <p class="desc">Clear intervals</p>
+          </article>
+          <article class="forecast-card">
+            <p class="day">Thu</p>
+            <p class="icon">Clouds</p>
+            <p class="range">29&deg;C / 21&deg;C</p>
+            <p class="desc">Cloud cover</p>
+          </article>
+          <article class="forecast-card">
+            <p class="day">Fri</p>
+            <p class="icon">Sunny</p>
+            <p class="range">32&deg;C / 24&deg;C</p>
+            <p class="desc">Sunny</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="radar">
+        <div class="section-header">
+          <h2>Radar Snapshot</h2>
+          <button class="ghost">Animate</button>
+        </div>
+        <div class="radar-card">
+          <div class="radar-grid">
+            <span class="radar-dot"></span>
+            <span class="radar-dot"></span>
+            <span class="radar-dot"></span>
+            <span class="radar-dot"></span>
+            <span class="radar-dot"></span>
+            <span class="radar-dot"></span>
+            <span class="radar-dot"></span>
+            <span class="radar-dot"></span>
+            <span class="radar-dot"></span>
+          </div>
+          <div class="radar-legend">
+            <p>Light showers east of the city.</p>
+            <p>Next update: 15 min</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cities">
+        <div class="section-header">
+          <h2>City Watch</h2>
+          <button class="ghost">Manage</button>
+        </div>
+        <div class="city-list">
+          <article class="city">
+            <div>
+              <p class="city-name">New Delhi</p>
+              <p class="city-sub">Sunny and warm</p>
+            </div>
+            <p class="city-temp">29&deg;C</p>
+          </article>
+          <article class="city">
+            <div>
+              <p class="city-name">Mumbai</p>
+              <p class="city-sub">Coastal breeze</p>
+            </div>
+            <p class="city-temp">28&deg;C</p>
+          </article>
+          <article class="city">
+            <div>
+              <p class="city-name">Chennai</p>
+              <p class="city-sub">Humid haze</p>
+            </div>
+            <p class="city-temp">30&deg;C</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <aside class="side-panel right">
+    <section class="panel-card">
+      <h3>Hourly</h3>
+      <div class="hourly">
+        <div class="hour">
+          <span>Now</span>
+          <span>28&deg;C</span>
+          <span>Clouds</span>
+        </div>
+        <div class="hour">
+          <span>2 PM</span>
+          <span>29&deg;C</span>
+          <span>Sunny</span>
+        </div>
+        <div class="hour">
+          <span>4 PM</span>
+          <span>29&deg;C</span>
+          <span>Sunny</span>
+        </div>
+        <div class="hour">
+          <span>6 PM</span>
+          <span>27&deg;C</span>
+          <span>Drizzle</span>
+        </div>
+        <div class="hour">
+          <span>8 PM</span>
+          <span>25&deg;C</span>
+          <span>Showers</span>
+        </div>
+        <div class="hour">
+          <span>10 PM</span>
+          <span>24&deg;C</span>
+          <span>Night</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-card">
+      <h3>Health Index</h3>
+      <div class="health">
+        <div>
+          <p class="health-label">Pollen</p>
+          <p class="health-value">Low</p>
+        </div>
+        <div>
+          <p class="health-label">AQI</p>
+          <p class="health-value">72</p>
+        </div>
+        <div>
+          <p class="health-label">UV Index</p>
+          <p class="health-value">6</p>
+        </div>
+      </div>
+    </section>
+  </aside>
+</div>
